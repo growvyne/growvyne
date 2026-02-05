@@ -1,6 +1,6 @@
 # 👋 Welcome to Growvyne
 
-[![Company Banner](link-to-banner-image)](https://ibb.co/wkmscBK)
+[![Company Banner](https://ibb.co/wkmscBK)](https://www.growvyne.com/)
 
 ## About Us
 We build web and mobile solutions for businesses, specializing in React, Node.js, and modern web technologies.
